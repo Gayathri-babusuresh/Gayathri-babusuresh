@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Gayathri-babusuresh.
-- 👀 I'm passionate about working on the frontend development.
-- 🌱 I’m currently learning the React framework.
+- 👋 Hi, I’m @Gayathri
+
+  
 
 <!---
 Gayathri-babusuresh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
